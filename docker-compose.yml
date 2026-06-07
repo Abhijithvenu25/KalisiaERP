@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  frappe:
+    image: frappe/erpnext:v15
+    platform: linux/arm64
+    container_name: erpnext
+    restart: unless-stopped
+    depends_on:
+      - mariadb
+      - redis-cache
+      - redis-queue
+      - redis-socketio
+    environment:
+      - DB_HOST=mariadb
+      - DB_ROOT_USER=root
+      - DB_ROOT_PASSWORD=123
+      - REDIS_CACHE=redis-cache
+      - REDIS_QUEUE=redis-queue
+      - REDIS_SOCKETIO=redis-socketio
+      - DB_PORT=3306
+      - DB_ROOT_HOST=mariadb
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+    ports:
+      - "80:8000"
+      - "443:443"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  mariadb:
+    image: mariadb:10.6
+    platform: linux/arm64
+    container_name: mariadb
+    restart: unless-stopped
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      - MARIADB_ROOT_PASSWORD=123
+      - MARIADB_AUTO_UPGRADE=1
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+  redis-cache:
+    image: redis:6-alpine
+    platform: linux/arm64
+    container_name: redis-cache
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_cache_data:/data
+
+  redis-queue:
+    image: redis:6-alpine
+    platform: linux/arm64
+    container_name: redis-queue
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_queue_data:/data
+
+  redis-socketio:
+    image: redis:6-alpine
+    platform: linux/arm64
+    container_name: redis-socketio
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_socketio_data:/data
+
+volumes:
+  sites:
+  mariadb_data:
+  redis_cache_data:
+  redis_queue_data:
+  redis_socketio_data:

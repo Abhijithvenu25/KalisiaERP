@@ -1,0 +1,25 @@
+[2026-06-06T09:09:47.300Z] WARN [chat-panel] Panel created/revived — setting webview HTML (24419 chars, sessionId=(new))
+[2026-06-06T10:20:14.606Z] WARN Auto-compact triggered: 91% of context window
+[2026-06-06T10:20:14.608Z] WARN Auto-compact succeeded — context replay scheduled for next turn
+[2026-06-06T10:20:14.611Z] WARN Compact completed (auto-compact) — context replay scheduled, old messages trimmed.
+[2026-06-06T11:55:09.819Z] WARN Approval timed out after 300s: Bash (c69e3947-f906-4aa1-b17e-79f8b6abe272)
+[2026-06-06T12:00:15.430Z] WARN Approval timed out after 300s: Bash (207dfe35-6a1a-4aff-84be-eeadb98ee3c3)
+[2026-06-06T12:05:45.827Z] WARN Approval timed out after 300s: Bash (85b611ad-757c-4e8b-9b44-33a2de35e288)
+[2026-06-06T12:11:40.069Z] WARN Approval timed out after 300s: Bash (b31f6756-94f9-44dc-9dfe-083882785b61)
+[2026-06-06T12:17:17.508Z] WARN Approval timed out after 300s: Bash (42841cf6-053a-49c0-8e7c-42c7fedca808)
+[2026-06-06T12:23:09.402Z] WARN Approval timed out after 300s: Bash (511ea538-83dc-4caf-a030-24088e5ac4a0)
+[2026-06-06T12:28:26.282Z] WARN Approval timed out after 300s: Bash (a5ffc291-e3b6-43a0-a313-5f898d8de761)
+[2026-06-06T12:34:49.829Z] WARN Approval timed out after 300s: Bash (b917ff66-a336-4daf-820f-fbbfe5d9e7a1)
+[2026-06-06T12:39:55.836Z] WARN Approval timed out after 300s: Bash (438a399f-0618-4d3b-95ba-ae9affa8d6a9)
+[2026-06-06T13:30:06.476Z] WARN Compact completed (manual /compact) — context replay scheduled, old messages trimmed.
+[2026-06-06T15:58:29.162Z] WARN Rolling summariser produced empty output — skipping.
+[2026-06-06T15:58:29.164Z] WARN Rolling summariser: run returned undefined — leaving session unchanged.
+[2026-06-07T06:28:04.975Z] WARN Auto-compact triggered: 330% of context window
+[2026-06-07T06:28:04.977Z] WARN Auto-compact succeeded — context replay scheduled for next turn
+[2026-06-07T06:28:04.979Z] WARN Compact completed (auto-compact) — context replay scheduled, old messages trimmed.
+[2026-06-07T06:45:24.751Z] WARN Auto-compact triggered: 205% of context window
+[2026-06-07T06:45:24.753Z] WARN Auto-compact succeeded — context replay scheduled for next turn
+[2026-06-07T06:45:24.755Z] WARN Compact completed (auto-compact) — context replay scheduled, old messages trimmed.
+[2026-06-07T06:59:21.765Z] WARN Compact completed (manual /compact) — context replay scheduled, old messages trimmed.
+[2026-06-07T07:24:25.200Z] WARN Rolling summariser produced empty output — skipping.
+[2026-06-07T07:24:25.203Z] WARN Rolling summariser: run returned undefined — leaving session unchanged.

@@ -1,0 +1,12 @@
+{
+  "turnId": "c0188e08-21b7-4cc4-b449-b844c5b0a08a",
+  "sessionId": "s-a2a29ef5-ed6c-448b-8072-29cf21f905fe",
+  "createdAt": "2026-06-07T07:09:41.423Z",
+  "files": [
+    {
+      "relativePath": "Project-Summary.md",
+      "existedBefore": false
+    }
+  ],
+  "label": "Write (session-allow)"
+}

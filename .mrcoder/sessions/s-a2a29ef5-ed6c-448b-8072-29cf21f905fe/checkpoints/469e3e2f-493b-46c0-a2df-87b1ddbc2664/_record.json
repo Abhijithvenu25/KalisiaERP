@@ -1,0 +1,12 @@
+{
+  "turnId": "469e3e2f-493b-46c0-a2df-87b1ddbc2664",
+  "sessionId": "s-a2a29ef5-ed6c-448b-8072-29cf21f905fe",
+  "createdAt": "2026-06-07T06:30:24.669Z",
+  "files": [
+    {
+      "relativePath": "frontend/README.md",
+      "existedBefore": true
+    }
+  ],
+  "label": "Write (session-allow)"
+}

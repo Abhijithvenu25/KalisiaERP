@@ -1,0 +1,16 @@
+{
+  "turnId": "492481a1-e1fd-4c9d-b697-826fc58cc7b7",
+  "sessionId": "s-a2a29ef5-ed6c-448b-8072-29cf21f905fe",
+  "createdAt": "2026-06-07T06:40:20.423Z",
+  "files": [
+    {
+      "relativePath": "frontend/src/components/AppLayout.vue",
+      "existedBefore": true
+    },
+    {
+      "relativePath": "frontend/src/views/LoginView.vue",
+      "existedBefore": true
+    }
+  ],
+  "label": "Edit (session-allow)"
+}

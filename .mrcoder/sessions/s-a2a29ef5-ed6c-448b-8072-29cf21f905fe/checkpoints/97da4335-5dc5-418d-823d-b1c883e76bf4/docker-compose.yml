@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  erpnext:
+    image: frappe/erpnext:v15.0.0
+    container_name: erpnext
+    ports:
+      - "80:8000"
+      - "443:443"
+    environment:
+      - MARIADB_HOST=mariadb
+      - REDIS_HOST=redis
+    volumes:
+      - ./assets:/assets
+      - /etc/localtime:/etc/localtime:ro
+    depends_on:
+      - mariadb
+      - redis
+    restart: unless-stopped
+
+  mariadb:
+    image: mariadb:10.6
+    container_name: mariadb
+    environment:
+      - MYSQL_ROOT_PASSWORD=frappe
+      - MYSQL_DATABASE=frappe
+      - MYSQL_USER=frappe
+      - MYSQL_PASSWORD=frappe
+    volumes:
+      - mariadb-data:/var/lib/mysql
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.0
+    container_name: redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+
+volumes:
+  mariadb-data:
+  redis-data:

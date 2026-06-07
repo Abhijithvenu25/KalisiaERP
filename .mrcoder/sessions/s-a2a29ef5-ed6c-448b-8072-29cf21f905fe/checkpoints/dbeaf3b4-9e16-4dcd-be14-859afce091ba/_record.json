@@ -1,0 +1,16 @@
+{
+  "turnId": "dbeaf3b4-9e16-4dcd-be14-859afce091ba",
+  "sessionId": "s-a2a29ef5-ed6c-448b-8072-29cf21f905fe",
+  "createdAt": "2026-06-07T06:48:03.767Z",
+  "files": [
+    {
+      "relativePath": "frontend/src/stores/auth.ts",
+      "existedBefore": true
+    },
+    {
+      "relativePath": "frontend/src/views/LoginView.vue",
+      "existedBefore": true
+    }
+  ],
+  "label": "Edit (session-allow)"
+}

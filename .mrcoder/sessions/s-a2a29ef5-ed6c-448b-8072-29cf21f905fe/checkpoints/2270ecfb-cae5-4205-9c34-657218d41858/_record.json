@@ -1,0 +1,12 @@
+{
+  "turnId": "2270ecfb-cae5-4205-9c34-657218d41858",
+  "sessionId": "s-a2a29ef5-ed6c-448b-8072-29cf21f905fe",
+  "createdAt": "2026-06-06T10:38:06.063Z",
+  "files": [
+    {
+      "relativePath": "frappe_docker/pwd.yml",
+      "existedBefore": true
+    }
+  ],
+  "label": "Edit /Users/abhijithvenu/Erp/frappe_docker/pwd.yml"
+}
